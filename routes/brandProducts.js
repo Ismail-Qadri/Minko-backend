@@ -1,6 +1,6 @@
 import express from "express";
 import mongoose from "mongoose";
-import BrandProduct from "../models/brandProducts.js";
+import BrandProduct from '../models/brandProducts.js';
 
 const router = express.Router();
 // PUT /api/brand-products/:id - Update a brand product
